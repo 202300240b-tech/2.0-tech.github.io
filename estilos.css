@@ -1,0 +1,481 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#111;
+    color:white;
+}
+
+/* HEADER */
+
+header{
+    width:100%;
+    position:fixed;
+    top:0;
+    left:0;
+    z-index:1000;
+    background:rgba(0,0,0,0.7);
+    backdrop-filter:blur(10px);
+}
+
+.navbar{
+    width:90%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 0;
+}
+
+.logo h1{
+    font-family:'Playfair Display',serif;
+    color:#d4af37;
+    font-size:32px;
+}
+
+.menu{
+    display:flex;
+    gap:30px;
+}
+
+.menu a{
+    text-decoration:none;
+    color:white;
+    font-weight:500;
+    transition:0.3s;
+}
+
+.menu a:hover{
+    color:#d4af37;
+}
+
+.btn-login{
+    background:#a30000;
+    padding:10px 22px;
+    border-radius:30px;
+}
+
+.btn-login:hover{
+    background:#d4af37;
+    color:black !important;
+}
+
+/* HERO */
+
+.hero{
+    width:100%;
+    height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.7)),
+    url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=1600&auto=format&fit=crop');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero-content{
+    max-width:800px;
+}
+
+.hero h2{
+    font-size:70px;
+    font-family:'Playfair Display',serif;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:20px;
+    line-height:1.7;
+    margin-bottom:35px;
+    color:#ddd;
+}
+
+.hero-buttons{
+    display:flex;
+    gap:20px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.btn{
+    padding:15px 35px;
+    border:none;
+    border-radius:40px;
+    text-decoration:none;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.btn-primary{
+    background:#a30000;
+    color:white;
+}
+
+.btn-primary:hover{
+    background:#d4af37;
+    color:black;
+}
+
+.btn-secondary{
+    border:2px solid #d4af37;
+    color:#d4af37;
+}
+
+.btn-secondary:hover{
+    background:#d4af37;
+    color:black;
+}
+
+/* SECCIONES */
+
+section{
+    padding:100px 10%;
+}
+
+.titulo-seccion{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.titulo-seccion h2{
+    font-size:45px;
+    font-family:'Playfair Display',serif;
+    color:#d4af37;
+    margin-bottom:15px;
+}
+
+.titulo-seccion p{
+    color:#bbb;
+}
+
+/* PLATOS */
+
+.contenedor-platos{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.plato{
+    background:#1b1b1b;
+    border-radius:20px;
+    overflow:hidden;
+    transition:0.3s;
+}
+
+.plato:hover{
+    transform:translateY(-10px);
+}
+
+.plato img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.contenido-plato{
+    padding:25px;
+}
+
+.contenido-plato h3{
+    margin-bottom:15px;
+    font-size:25px;
+    color:#d4af37;
+}
+
+.contenido-plato p{
+    color:#ccc;
+    margin-bottom:15px;
+    line-height:1.6;
+}
+
+.precio{
+    color:#ff4d4d;
+    font-size:22px;
+    font-weight:bold;
+}
+
+/* NOSOTROS */
+
+.nosotros{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:50px;
+    align-items:center;
+}
+
+.nosotros img{
+    width:100%;
+    border-radius:20px;
+}
+
+.texto-nosotros h2{
+    font-size:45px;
+    margin-bottom:20px;
+    color:#d4af37;
+    font-family:'Playfair Display',serif;
+}
+
+.texto-nosotros p{
+    line-height:1.8;
+    color:#ddd;
+}
+
+/* DELIVERY */
+
+.delivery{
+    background:#1b1b1b;
+    border-radius:25px;
+    text-align:center;
+    padding:60px 30px;
+}
+
+.delivery i{
+    font-size:70px;
+    color:#d4af37;
+    margin-bottom:25px;
+}
+
+.delivery h2{
+    font-size:40px;
+    color:#d4af37;
+    margin-bottom:20px;
+}
+
+.delivery p{
+    max-width:700px;
+    margin:auto;
+    color:#cccccc;
+    line-height:1.8;
+    margin-bottom:30px;
+}
+
+/* CONTACTO */
+
+.contacto{
+    text-align:center;
+}
+
+.contacto h2{
+    font-size:45px;
+    margin-bottom:20px;
+    color:#d4af37;
+}
+
+.contacto p{
+    margin-bottom:15px;
+    color:#ccc;
+}
+
+.redes{
+    margin-top:30px;
+    display:flex;
+    justify-content:center;
+    gap:20px;
+}
+
+.redes a{
+    width:50px;
+    height:50px;
+    border-radius:50%;
+    background:#1b1b1b;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-decoration:none;
+    color:#d4af37;
+    font-size:22px;
+    transition:0.3s;
+}
+
+.redes a:hover{
+    background:#d4af37;
+    color:black;
+}
+
+/* FOOTER */
+
+footer{
+    background:black;
+    text-align:center;
+    padding:30px;
+    color:#aaa;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+    .navbar{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    .menu{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .hero h2{
+        font-size:50px;
+    }
+
+}
+.logo-img {
+    width: 70px;        /* tamaño del logo */
+    height: auto;        /* mantiene proporción */
+    display: block;      /* elimina espacios raros debajo */
+    object-fit: contain; /* asegura que no se deforme */
+    cursor: pointer;     /* opcional: efecto de clic */
+}
+.logo-img1 {
+    display: 510px;
+    margin: 0 auto;
+    width: 200px;
+    height: auto;
+}
+
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #0d0d0e;
+  color: #222;
+}
+
+.encabezado {
+  background: linear-gradient(135deg, #0f172a, #0284c7);
+  color: white;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.encabezado h1 {
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+.encabezado p {
+  font-size: 18px;
+}
+
+.contenido {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.tarjeta {
+  background: white;
+  padding: 35px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.tarjeta h2 {
+  color: #0284c7;
+  margin-bottom: 15px;
+  font-size: 30px;
+}
+
+.tarjeta p {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.nota {
+  margin-top: 20px;
+  font-weight: bold;
+  color: #0f172a;
+}
+
+/* BOTÓN FLOTANTE DE WHATSAPP */
+.whatsapp {
+  position: fixed;
+  width: 65px;
+  height: 65px;
+  right: 25px;
+  bottom: 25px;
+  background: #2587d3;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.30);
+  z-index: 1000;
+  transition: 0.3s ease;
+}
+
+.whatsapp:hover {
+  transform: scale(1.12);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.40);
+}
+
+.whatsapp img {
+  width: 38px;
+  height: 38px;
+}
+
+/* EFECTO DE PULSO */
+.whatsapp::before {
+  content: "";
+  position: absolute;
+  width: 75px;
+  height: 75px;
+  background: rgba(188, 211, 37, 0.45);
+  border-radius: 50%;
+  z-index: -1;
+  animation: pulso 1.6s infinite;
+}
+
+@keyframes pulso {
+  0% {
+    transform: scale(0.8);
+    opacity: 0.8;
+  }
+
+  100% {
+    transform: scale(1.5);
+    opacity: 0;
+  }
+}
+
+/* ADAPTACIÓN PARA CELULAR */
+@media (max-width: 600px) {
+  .encabezado h1 {
+    font-size: 28px;
+  }
+
+  .encabezado p,
+  .tarjeta p {
+    font-size: 16px;
+  }
+
+  .whatsapp {
+    width: 58px;
+    height: 58px;
+    right: 18px;
+    bottom: 18px;
+  }
+
+  .whatsapp img {
+    width: 34px;
+    height: 34px;
+  }
+}
